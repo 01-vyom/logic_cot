@@ -1,8 +1,7 @@
-# logic_cot
+# logic_cot | [Report](https://docs.google.com/document/d/11slXsU6zePR99AJp8ARvFP4Dv61v_bAjTvYNxcfPdh4/edit?tab=t.0#heading=h.hu1z90wh1mcn)
 
 ![IRAC premise-sensitivity probing workflow](standalone_writeup/assets/01_irac_pipeline_diagram.png)
 
-   [Report](standalone_writeup/The_Unspoken_Logic.md)
 
 1. **Title:**  
     The Unspoken Logic: Detecting Structural Unfaithfulness and Implicit Reliance in LLM Reasoning
