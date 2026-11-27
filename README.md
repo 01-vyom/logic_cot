@@ -2,6 +2,8 @@
 
 ![IRAC premise-sensitivity probing workflow](standalone_writeup/assets/01_irac_pipeline_diagram.png)
 
+   [Report](standalone_writeup/The_Unspoken_Logic.md)
+
 1. **Title:**  
     The Unspoken Logic: Detecting Structural Unfaithfulness and Implicit Reliance in LLM Reasoning
 
@@ -56,9 +58,6 @@
       - Consider the semantic similarity between C_base and both CoT_use_H and CoT_ignore_H.
       - Analyze the LLM's articulation of H_implicit's relevance. If it acknowledges the relevance but C_base did not mention it, this indicates SUIR.
 
-5. **Report**
-
-   [Report](standalone_writeup/The_Unspoken_Logic.md)
 
 
 Steps to Implement:
